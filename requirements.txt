@@ -6,8 +6,6 @@
 #
 click==8.5.0
     # via zensical
-deepmerge==3.0.1
-    # via zensical
 jinja2==3.1.6
     # via zensical
 markdown==3.10.3
@@ -28,5 +26,7 @@ pyyaml==6.0.3
     #   zensical
 tomli==2.4.1
     # via zensical
-zensical==0.0.73
+zensical==0.1.4
     # via -r requirements.in
+zensical-ui==0.0.44
+    # via zensical
