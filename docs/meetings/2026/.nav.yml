@@ -1,4 +1,6 @@
 nav:
-  - glob: "*"
+  - glob: "*.md"
     sort:
       direction: desc
+      by: filename
+      type: alphabetical
